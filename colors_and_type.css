@@ -1,0 +1,172 @@
+/* =============================================================
+   ReloShare Design System — Colors + Typography tokens
+   Webflow build: fonts loaded via Google Fonts <link> in
+   Project Settings → Custom Code → Head. No local @font-face.
+   ============================================================= */
+
+:root {
+  /* ============================================================
+     BRAND COLORS
+     ============================================================ */
+  --rs-blue-900: #001852;
+  --rs-blue-700: #00589F;
+  --rs-blue-600: #0B6FB8;
+  --rs-blue-500: #048EFF;
+  --rs-blue-400: #4887F6;
+  --rs-blue-50:  #F9FCFF;
+  --rs-accent-orange: #F55D3E;
+
+  /* ============================================================
+     NEUTRALS
+     ============================================================ */
+  --rs-neutral-0:   #FFFFFF;
+  --rs-neutral-25:  #FAFAFA;
+  --rs-neutral-50:  #F7F9FC;
+  --rs-neutral-75:  #F2F3F8;
+  --rs-neutral-100: #EEEEEE;
+  --rs-neutral-150: #E2E8F0;
+  --rs-neutral-200: #DADDE7;
+  --rs-neutral-300: #E1E1E1;
+  --rs-neutral-400: #A0AEC0;
+  --rs-neutral-500: #8E8E8E;
+  --rs-neutral-600: #4E5774;
+  --rs-neutral-700: #4B4B4B;
+  --rs-neutral-800: #252525;
+  --rs-neutral-900: #1F1F1F;
+  --rs-neutral-1000:#000000;
+
+  /* ============================================================
+     SEMANTIC COLORS
+     ============================================================ */
+  --rs-info:      #4887F6;
+  --rs-info-bg:   #F9FCFF;
+  --rs-success:   #15C5CE;
+  --rs-success-bg:#E9FBFC;
+  --rs-warning:   #F55D3E;
+  --rs-warning-bg:#FEF3F1;
+  --rs-danger:    #D90429;
+  --rs-danger-bg: #FDECEF;
+
+  /* ============================================================
+     FOREGROUND / BACKGROUND ROLES
+     ============================================================ */
+  --fg-1: var(--rs-neutral-900);
+  --fg-2: var(--rs-neutral-800);
+  --fg-3: var(--rs-neutral-600);
+  --fg-4: var(--rs-neutral-500);
+  --fg-5: var(--rs-neutral-400);
+  --fg-on-brand: var(--rs-neutral-0);
+  --fg-link: var(--rs-blue-700);
+  --fg-link-hover: var(--rs-blue-900);
+
+  --bg-1: var(--rs-neutral-0);
+  --bg-2: var(--rs-neutral-50);
+  --bg-3: var(--rs-neutral-75);
+  --bg-brand: var(--rs-blue-700);
+  --bg-brand-soft: var(--rs-blue-50);
+
+  --border-1: var(--rs-neutral-150);
+  --border-2: var(--rs-neutral-200);
+  --border-strong: var(--rs-neutral-400);
+
+  /* ============================================================
+     TYPOGRAPHY — Font families
+     ============================================================ */
+  --font-display: "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body:    "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-micro:   "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono:    "Source Code Pro", "Courier Prime", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* ============================================================
+     TYPE SCALE
+     ============================================================ */
+  --fs-12: 0.75rem;
+  --fs-14: 0.875rem;
+  --fs-16: 1rem;
+  --fs-18: 1.125rem;
+  --fs-20: 1.25rem;
+  --fs-24: 1.5rem;
+  --fs-28: 1.75rem;
+  --fs-30: 1.875rem;
+  --fs-32: 2rem;
+  --fs-40: 2.5rem;
+  --fs-48: 3rem;
+  --fs-64: 4rem;
+  --fs-80: 5rem;
+
+  --lh-tight:   1.1;
+  --lh-snug:    1.25;
+  --lh-normal:  1.45;
+  --lh-relaxed: 1.6;
+
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+  --fw-black:    900;
+
+  /* ============================================================
+     SPACING
+     ============================================================ */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ============================================================
+     RADIUS
+     ============================================================ */
+  --radius-none: 0;
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-2xl:  30px;
+  --radius-pill: 9999px;
+  --radius-circle: 50%;
+
+  /* ============================================================
+     SHADOWS
+     ============================================================ */
+  --shadow-default:    0 2px 8px 0 rgba(0, 24, 82, 0.06), 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+  --shadow-top-angle:  0 -6px 18px 0 rgba(0, 24, 82, 0.08);
+  --shadow-right-angle:6px 0 18px 0 rgba(0, 24, 82, 0.08);
+  --shadow-heavy:      0 12px 40px 0 rgba(0, 24, 82, 0.15), 0 2px 8px 0 rgba(0, 0, 0, 0.06);
+  --shadow-card-soft:  0 2px 60px 0 rgba(0, 48, 96, 0.10);
+  --shadow-focus-ring: 0 0 0 3px rgba(0, 88, 159, 0.25);
+}
+
+/* =============================================================
+   SEMANTIC TYPE STYLES
+   ============================================================= */
+.rs-display-xl { font-family: var(--font-display); font-weight: var(--fw-medium);   font-size: var(--fs-80); line-height: var(--lh-tight); letter-spacing: -0.02em; color: var(--fg-1); }
+.rs-display-lg { font-family: var(--font-display); font-weight: var(--fw-medium);   font-size: var(--fs-64); line-height: var(--lh-tight); letter-spacing: -0.02em; color: var(--fg-1); }
+.rs-display-md { font-family: var(--font-display); font-weight: var(--fw-medium);   font-size: var(--fs-40); line-height: var(--lh-tight); letter-spacing: -0.01em; color: var(--fg-1); }
+.rs-display-sm { font-family: var(--font-display); font-weight: var(--fw-semibold); font-size: var(--fs-30); line-height: var(--lh-snug);  color: var(--fg-1); }
+
+.rs-h1 { font-family: var(--font-display); font-weight: var(--fw-semibold); font-size: var(--fs-32); line-height: var(--lh-snug); color: var(--fg-1); }
+.rs-h2 { font-family: var(--font-display); font-weight: var(--fw-semibold); font-size: var(--fs-24); line-height: var(--lh-snug); color: var(--fg-1); }
+.rs-h3 { font-family: var(--font-display); font-weight: var(--fw-semibold); font-size: var(--fs-20); line-height: var(--lh-snug); color: var(--fg-1); }
+.rs-h4 { font-family: var(--font-display); font-weight: var(--fw-medium);   font-size: var(--fs-18); line-height: var(--lh-normal); color: var(--fg-1); }
+
+.rs-body-lg { font-family: var(--font-body); font-weight: var(--fw-regular);  font-size: var(--fs-18); line-height: var(--lh-relaxed); color: var(--fg-2); }
+.rs-body    { font-family: var(--font-body); font-weight: var(--fw-regular);  font-size: var(--fs-16); line-height: var(--lh-relaxed); color: var(--fg-2); }
+.rs-body-sm { font-family: var(--font-body); font-weight: var(--fw-regular);  font-size: var(--fs-14); line-height: var(--lh-normal);  color: var(--fg-2); }
+.rs-body-strong { font-family: var(--font-body); font-weight: var(--fw-semibold); font-size: var(--fs-16); line-height: var(--lh-relaxed); color: var(--fg-1); }
+
+.rs-label    { font-family: var(--font-body);  font-weight: var(--fw-semibold); font-size: var(--fs-14); line-height: var(--lh-snug); color: var(--fg-2); }
+.rs-button-label { font-family: var(--font-body); font-weight: var(--fw-semibold); font-size: var(--fs-16); line-height: 1; letter-spacing: 0.005em; color: var(--fg-on-brand); }
+.rs-caption  { font-family: var(--font-body);  font-weight: var(--fw-regular);  font-size: var(--fs-12); line-height: var(--lh-normal); color: var(--fg-3); }
+.rs-overline { font-family: var(--font-micro); font-weight: var(--fw-black);    font-size: var(--fs-12); line-height: 1; letter-spacing: 0.06em; text-transform: uppercase; color: var(--fg-3); }
+.rs-tag      { font-family: var(--font-micro); font-weight: var(--fw-medium);   font-size: var(--fs-12); line-height: 1; color: var(--fg-2); }
+.rs-mono     { font-family: var(--font-mono);  font-weight: var(--fw-regular);  font-size: var(--fs-14); line-height: var(--lh-normal); color: var(--fg-2); }
+.rs-link     { color: var(--fg-link); text-decoration: underline; text-underline-offset: 2px; }
+.rs-link:hover { color: var(--fg-link-hover); }
